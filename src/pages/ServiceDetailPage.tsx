@@ -28,7 +28,10 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
   const service = getServiceBySlug(serviceSlug);
   const category = getCategoryBySlug(categorySlug);
 
-  const getAuthorityName = (slug: string): string => {
+  const getAuthorityName = (slug: string, svcSlug: string): string => {
+    if (svcSlug === 'rera-license') {
+      return 'State RERA Authority (TNRERA & Pan-India RERA)';
+    }
     switch (slug) {
       case 'ra-license':
         return 'Ministry of External Affairs (MEA · eMigrate)';
@@ -136,7 +139,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                       category.slug === 'ra-license' ? 'text-[#D99A32]' : 'text-white'
                     }`}
                   >
-                    {getAuthorityName(category.slug)}
+                    {getAuthorityName(category.slug, service.slug)}
                   </span>
                 </div>
                 <div>

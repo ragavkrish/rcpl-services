@@ -58,7 +58,7 @@ export const Header: React.FC = () => {
       slug: 'registrations',
       slugs: ['registrations'],
       featured: false,
-      description: 'GSTIN, MSME / Udyam, Startup India DPIIT, Import Export Code (IEC), and APEDA.',
+      description: 'RERA License for Builders, GSTIN, Startup India DPIIT, Import Export Code (IEC), PWD & APEDA.',
     },
     {
       title: 'Trademark & IP',

@@ -31,11 +31,11 @@ export const serviceCategories: ServiceCategory[] = [
     title: 'Registrations & Licences',
     slug: 'registrations',
     shortDescription:
-      'Mandatory and sectoral operational registrations including GST, IEC, APEDA, PWD, and Startup India recognitions.',
+      'Mandatory and sectoral operational registrations including RERA for real estate builders, GST, IEC, APEDA, PWD, and Startup India recognitions.',
     editorialIntro:
-      'Operating legally within specific trade domains or regional public contracting requires verified statutory registrations. We assist with application assembly and submission alignment.',
+      'Operating legally within specific trade domains, real estate development, or regional public contracting requires verified statutory registrations. We assist with application assembly and submission alignment.',
     status: 'published',
-    serviceCountCandidate: 7,
+    serviceCountCandidate: 8,
   },
   {
     id: 'cat-4',
@@ -603,6 +603,63 @@ export const candidateServices: ServiceItem[] = [
     relatedServiceSlugs: ['gst-filing', 'gst-cancellation', 'import-export-code'],
   },
   {
+    id: 'reg-rera',
+    title: 'RERA License for Real Estate Builders',
+    slug: 'rera-license',
+    categorySlug: 'registrations',
+    categoryTitle: 'Registrations & Licences',
+    status: 'published',
+    isFeatured: true,
+    summary:
+      'Mandatory Real Estate Regulatory Authority (RERA) project & promoter registration for real estate builders and developers across India (including TNRERA).',
+    overview:
+      'Under Section 3 of the Real Estate (Regulation and Development) Act, 2016, every real estate builder or promoter developing a residential, commercial, or plotted project exceeding 500 square meters of land area or comprising more than 8 units/apartments must obtain prior RERA registration before advertising, marketing, booking, or selling any unit. We facilitate end-to-end RERA registration—covering TNRERA in Tamil Nadu and respective State RERA portals pan-India—including title document assembly, sanctioned plan verification, Form-B promoter declarations, designated 70% escrow account documentation, and quarterly statutory compliance guidance.',
+    whoNeedsThis: [
+      'Real estate builders and developers launching residential apartments, villas, or commercial complexes (>500 sq. m. or >8 units)',
+      'Plotted layout promoters requiring mandatory State RERA / TNRERA approval before marketing or sale',
+      'Ongoing real estate projects without a completion certificate requiring regulatory regularization or phase-wise registration',
+      'Joint venture (JV) and redevelopment promoters seeking compliant promoter registration and quarterly progress filings',
+    ],
+    whatHappensNext: [
+      {
+        step: 1,
+        title: 'Project Eligibility & Title Vetting',
+        description: 'Verify land area, unit count, DTCP/CMDA/local planning authority sanctions, encumbrance certificates, and legal title chain.',
+      },
+      {
+        step: 2,
+        title: 'Dossier, Escrow & Form-B Assembly',
+        description: 'Compile architect/engineer/CA certificates, 70% RERA escrow bank account letter, proforma allotment/sale agreements, and promoter affidavits.',
+      },
+      {
+        step: 3,
+        title: 'State RERA Portal Filing & Clarification',
+        description: 'Lodge the project application on TNRERA or the respective State RERA portal, remit statutory registration fees, and address authority scrutiny remarks until registration certificate grant.',
+      },
+    ],
+    documentGuidance:
+      'Promoter PAN & entity incorporation records, audited balance sheets & ITRs (last 3 years), land title deeds & latest Encumbrance Certificate (EC), approved layout/building plans (CMDA/DTCP/local body), commencement certificate, Form-B declaration affidavit, 70% RERA bank account details, architect/structural engineer/CA certificates, and proforma sale/construction agreements.',
+    faqs: [
+      {
+        question: 'When is RERA registration mandatory for a real estate builder?',
+        answer: 'Under Section 3 of the RERA Act, 2016, registration is mandatory prior to advertising or selling units if the proposed land area to be developed exceeds 500 square meters OR the number of apartments/units proposed to be developed exceeds 8 across all phases.',
+      },
+      {
+        question: 'Can a builder advertise or accept booking advances before receiving the RERA number?',
+        answer: 'No. Promoting, marketing, advertising, or accepting booking advances without a valid State RERA registration number attracts strict statutory penalties of up to 10% of the estimated project cost under Section 59 of the RERA Act.',
+      },
+      {
+        question: 'Do you handle TNRERA as well as other State RERA registrations?',
+        answer: 'Yes. From our Chennai head office we facilitate TNRERA registrations across Tamil Nadu as well as pan-India State RERA applications in compliance with respective state rules and fee schedules.',
+      },
+      {
+        question: 'What ongoing compliances apply after RERA registration is granted?',
+        answer: 'Registered promoters must maintain the mandatory 70% project collection account, submit quarterly physical and financial progress updates on the RERA portal, and file annual CA-audited project statements until completion.',
+      },
+    ],
+    relatedServiceSlugs: ['pwd-registration', 'private-limited-company', 'gst-registration'],
+  },
+  {
     id: 'reg-iata',
     title: 'IATA-related registration or services',
     slug: 'iata-services',
@@ -769,7 +826,7 @@ export const candidateServices: ServiceItem[] = [
         answer: 'Yes, each state Public Works Department maintains distinct class thresholds and documentation guidelines.',
       },
     ],
-    relatedServiceSlugs: ['gst-registration', 'private-limited-company'],
+    relatedServiceSlugs: ['rera-license', 'gst-registration', 'private-limited-company'],
   },
   {
     id: 'reg-startup-india',

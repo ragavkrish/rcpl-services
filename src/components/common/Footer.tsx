@@ -212,17 +212,17 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/services/registrations/rera-license" className="hover:text-white transition-colors block py-0.5 sm:py-0">
+                  RERA License (Real Estate Builders)
+                </Link>
+              </li>
+              <li>
                 <Link to="/services/registrations/gst-registration" className="hover:text-white transition-colors block py-0.5 sm:py-0">
                   GST Registration
                 </Link>
               </li>
               <li>
-                <Link to="/services/registrations/msme-udyam-registration" className="hover:text-white transition-colors block py-0.5 sm:py-0">
-                  MSME / Udyam Certificate
-                </Link>
-              </li>
-              <li>
-                <Link to="/services/registrations/startup-india-recognition" className="hover:text-white transition-colors block py-0.5 sm:py-0">
+                <Link to="/services/registrations/startup-india-registration" className="hover:text-white transition-colors block py-0.5 sm:py-0">
                   Startup India DPIIT
                 </Link>
               </li>
@@ -237,7 +237,7 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/services/registrations/pwd-contractor-license" className="hover:text-white transition-colors block py-0.5 sm:py-0">
+                <Link to="/services/registrations/pwd-registration" className="hover:text-white transition-colors block py-0.5 sm:py-0">
                   PWD Contractor License
                 </Link>
               </li>
