@@ -34,6 +34,10 @@ export const AboutPage: React.FC = () => {
             <p className="text-sm sm:text-lg text-[#CCD3DA] leading-relaxed font-normal">
               A dedicated corporate facilitation firm built to provide clear, methodical navigation through company incorporation, <span className="text-[#D99A32] font-semibold">MEA Overseas RA licensing</span>, trademark registrations, taxation records, and statutory secretarial governance across India.
             </p>
+
+            <p className="text-xs text-[#A5B4C4] pt-1 font-mono">
+              This website is owned by <span className="text-white font-semibold">RAGAV CONSULTANCY PRIVATE LIMITED</span> · CIN: U70200TN2026PTC195251
+            </p>
           </div>
         </div>
       </motion.section>
@@ -176,13 +180,30 @@ export const AboutPage: React.FC = () => {
         viewport={viewportConfig}
         className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8"
       >
-        <div className="p-4 sm:p-6 bg-slate-50/80 sm:bg-white border-l-2 sm:border border-[#152E4D] sm:border-slate-200/80 rounded-none sm:rounded-xl sm:shadow-2xs space-y-1.5 text-xs text-slate-600">
+        <div className="p-4 sm:p-6 bg-slate-50/80 sm:bg-white border-l-2 sm:border border-[#152E4D] sm:border-slate-200/80 rounded-none sm:rounded-xl sm:shadow-2xs space-y-2.5 text-xs text-slate-600">
           <h3 className="font-semibold text-[#121B24]">
-            Institutional Transparency Policy
+            Institutional Transparency &amp; Corporate Ownership
           </h3>
           <p className="leading-relaxed">
-            In strict compliance with accuracy and anti-fabrication guidelines, RCPL Services presents only verifiable operational scopes. We do not display fictitious customer statistics, unverified industry badges, or fabricated office photography. All statutory approvals are issued solely by sovereign government authorities.
+            This website is owned by <strong className="text-[#121B24]">RAGAV CONSULTANCY PRIVATE LIMITED</strong> (<span className="font-mono">CIN: U70200TN2026PTC195251</span>). In strict compliance with accuracy and anti-fabrication guidelines, RCPL Services presents only verifiable operational scopes. We do not display fictitious customer statistics, unverified industry badges, or fabricated office photography. All statutory approvals are issued solely by sovereign government authorities.
           </p>
+          <div className="pt-2 border-t border-slate-200/70 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] font-medium">
+            <Link to="/terms-and-conditions" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+              Terms &amp; Conditions
+            </Link>
+            <Link to="/privacy-policy" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+              Privacy Policy
+            </Link>
+            <Link to="/cookie-policy" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+              Cookie Policy
+            </Link>
+            <Link to="/disclaimer" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+              Disclaimer
+            </Link>
+            <Link to="/refund-and-cancellation-policy" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+              Refund &amp; Cancellation Policy
+            </Link>
+          </div>
         </div>
       </motion.section>
 

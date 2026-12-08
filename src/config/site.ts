@@ -7,6 +7,8 @@
 export interface SiteConfig {
   name: string;
   shortName: string;
+  legalEntityName: string;
+  cin: string;
   tagline: string;
   description: string;
   /**
@@ -22,12 +24,13 @@ export interface SiteConfig {
 export const siteConfig: SiteConfig = {
   name: "RCPL Services",
   shortName: "RCPL",
+  legalEntityName: "RAGAV CONSULTANCY PRIVATE LIMITED",
+  cin: "U70200TN2026PTC195251",
   tagline: "Corporate Facilitation, Taxation & Compliance Advisory",
   description:
     "Business registrations, intellectual property, taxation, and compliance services—helping you find the right next step for your requirements.",
-  // Leave empty by default per client instruction. Client can supply via VITE_WHATSAPP_NUMBER.
-  whatsAppNumber: (typeof import.meta !== 'undefined' && import.meta.env?.VITE_WHATSAPP_NUMBER) || "",
-  defaultEmailPrompt: "enquiry@rcplservices.com",
+  whatsAppNumber: (typeof import.meta !== 'undefined' && import.meta.env?.VITE_WHATSAPP_NUMBER) || "917812877363",
+  defaultEmailPrompt: "ragavconsultancy@gmail.com",
   status: "candidate_catalogue_awaiting_confirmation",
 };
 

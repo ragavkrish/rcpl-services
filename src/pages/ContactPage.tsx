@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
+import { Link } from '../components/common/Link';
 import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import { EnquiryForm } from '../components/enquiry/EnquiryForm';
 import { fadeInUp, viewportConfig } from '../utils/motion';
@@ -82,7 +83,7 @@ export const ContactPage: React.FC = () => {
                 Chennai Head Office &amp; Operating Hours
               </h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Our advisory desk reviews incoming WhatsApp enquiries during regular commercial business hours (Monday to Saturday, 9:30 AM to 6:30 PM IST).
+                This website is owned by <strong className="text-[#121B24]">RAGAV CONSULTANCY PRIVATE LIMITED</strong> (<span className="font-mono text-[#121B24]">CIN: U70200TN2026PTC195251</span>). Our advisory desk reviews incoming WhatsApp enquiries during regular commercial business hours (Monday to Saturday, 9:30 AM to 6:30 PM IST).
               </p>
               <div className="pt-2 border-t border-slate-100 text-xs text-slate-700 space-y-2.5">
                 <div className="flex items-start gap-2.5">
@@ -91,14 +92,14 @@ export const ContactPage: React.FC = () => {
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Phone className="w-4 h-4 text-[#152E4D] shrink-0" />
-                  <a href="tel:+918691001900" className="hover:text-[#152E4D] font-semibold py-0.5">
-                    +91 86910 01900
+                  <a href="tel:+917812877363" className="hover:text-[#152E4D] font-semibold py-0.5">
+                    +91 78128 77363
                   </a>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Mail className="w-4 h-4 text-[#1D4ED8] shrink-0" />
-                  <a href="mailto:enquiry@rcplservices.com" className="hover:text-[#152E4D] py-0.5">
-                    enquiry@rcplservices.com
+                  <a href="mailto:ragavconsultancy@gmail.com" className="hover:text-[#152E4D] py-0.5">
+                    ragavconsultancy@gmail.com
                   </a>
                 </div>
                 <div className="flex items-center gap-2.5">
@@ -108,13 +109,27 @@ export const ContactPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="p-4 sm:p-6 bg-slate-50 border-l-2 sm:border border-[#152E4D] sm:border-slate-200/80 rounded-none sm:rounded-xl space-y-1.5 text-xs text-slate-600">
+            <div className="p-4 sm:p-6 bg-slate-50 border-l-2 sm:border border-[#152E4D] sm:border-slate-200/80 rounded-none sm:rounded-xl space-y-2.5 text-xs text-slate-600">
               <div className="font-semibold text-[#121B24]">
-                Confidentiality &amp; Privacy
+                Confidentiality, Privacy &amp; Governance Policies
               </div>
               <p className="leading-relaxed">
                 Your submitted details are passed directly into your local WhatsApp application via secure URL parameters. We do not store your contact numbers in an external commercial marketing database.
               </p>
+              <div className="pt-1 flex flex-wrap items-center gap-x-3.5 gap-y-1.5 text-[11px] font-medium">
+                <Link to="/privacy-policy" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+                  Privacy Policy
+                </Link>
+                <Link to="/cookie-policy" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+                  Cookie Policy
+                </Link>
+                <Link to="/disclaimer" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+                  Disclaimer
+                </Link>
+                <Link to="/refund-and-cancellation-policy" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2">
+                  Refund &amp; Cancellation
+                </Link>
+              </div>
             </div>
           </div>
         </div>

@@ -80,9 +80,6 @@ export const Footer: React.FC = () => {
                 <span className="font-display text-lg sm:text-xl font-bold text-white tracking-tight">
                   RCPL <span className="font-medium text-[#A5B4C4]">Services</span>
                 </span>
-                <p className="text-[10px] uppercase font-semibold text-[#7A8E9E] tracking-widest">
-                  Legal &amp; Business Advisory
-                </p>
               </div>
             </Link>
 
@@ -97,14 +94,14 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-[#60A5FA] shrink-0" />
-                <a href="mailto:enquiry@rcplservices.com" className="hover:text-white transition-colors">
-                  enquiry@rcplservices.com
+                <a href="mailto:ragavconsultancy@gmail.com" className="hover:text-white transition-colors">
+                  ragavconsultancy@gmail.com
                 </a>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-3.5 h-3.5 text-[#D99A32] shrink-0" />
-                <a href="tel:+918691001900" className="hover:text-white transition-colors font-medium">
-                  +91 86910 01900
+                <a href="tel:+917812877363" className="hover:text-white transition-colors font-medium">
+                  +91 78128 77363
                 </a>
               </div>
               <div className="flex items-center gap-2">
@@ -361,20 +358,28 @@ export const Footer: React.FC = () => {
 
         {/* Regulatory & Disclaimer Sub-footer */}
         <div className="pt-6 sm:pt-8 space-y-4 text-[#7A8E9E] text-xs">
-          <p className="leading-relaxed text-[11px]">
-            <strong className="text-white">Statutory Regulatory Notice:</strong> RCPL Services operates strictly as an independent corporate facilitation and statutory compliance documentation advisory platform. RCPL Services is not an official government department, regulatory registry, or judicial advocate practice. All company registrations, incorporation certificates, trademark grants, GST numbers, and licenses are evaluated and issued solely under sovereign legal authority by respective government departments (including the Ministry of Corporate Affairs, Trade Marks Registry, DGFT, and CBIC).
+          <p className="leading-relaxed text-[11px] text-[#CCD3DA]">
+            This website is owned by <strong className="text-white">RAGAV CONSULTANCY PRIVATE LIMITED</strong> <span className="font-mono text-[#A5B4C4]">(CIN: U70200TN2026PTC195251)</span>.
           </p>
 
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pt-4 border-t border-[#1C2C3D] text-[11px]">
+          <p className="leading-relaxed text-[11px]">
+            <strong className="text-white">Statutory Regulatory Notice:</strong> RCPL Services operates strictly as an independent corporate facilitation and statutory compliance documentation advisory platform. RCPL Services is not an official government department, regulatory registry, or judicial advocate practice. All company registrations, incorporation certificates, trademark grants, GST numbers, and licenses are evaluated and issued solely under sovereign legal authority by respective government departments (including the Ministry of External Affairs, Ministry of Corporate Affairs, Trade Marks Registry, DGFT, and CBIC).{' '}
+            <Link to="/disclaimer" className="text-[#A5B4C4] hover:text-white underline underline-offset-2 transition-colors">
+              Read full Disclaimer
+            </Link>
+            .
+          </p>
+
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pt-4 border-t border-[#1C2C3D] text-[11px]">
             <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-              <p>© {new Date().getFullYear()} RCPL Services. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} RAGAV CONSULTANCY PRIVATE LIMITED (RCPL Services). All rights reserved.</p>
               <span className="text-[#2C3F53] hidden sm:inline" aria-hidden="true">·</span>
               <p className="text-[#5B7083] text-[10.5px]">
                 Made by <span className="text-[#7E93A5] font-medium tracking-wide">linkkmediaa</span>
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-6 gap-y-2">
+            <nav aria-label="Footer company and legal links" className="flex flex-wrap items-center gap-x-4 sm:gap-x-5 gap-y-2">
               <Link to="/about" className="hover:text-white transition-colors py-1 sm:py-0">
                 About Us
               </Link>
@@ -384,13 +389,23 @@ export const Footer: React.FC = () => {
               <Link to="/faq" className="hover:text-white transition-colors py-1 sm:py-0">
                 FAQs
               </Link>
+              <span className="text-[#2C3F53] hidden sm:inline" aria-hidden="true">|</span>
               <Link to="/privacy-policy" className="hover:text-white transition-colors py-1 sm:py-0">
                 Privacy Policy
               </Link>
-              <Link to="/terms-of-service" className="hover:text-white transition-colors py-1 sm:py-0">
-                Terms of Service
+              <Link to="/terms-and-conditions" className="hover:text-white transition-colors py-1 sm:py-0">
+                Terms &amp; Conditions
               </Link>
-            </div>
+              <Link to="/cookie-policy" className="hover:text-white transition-colors py-1 sm:py-0">
+                Cookie Policy
+              </Link>
+              <Link to="/disclaimer" className="hover:text-white transition-colors py-1 sm:py-0">
+                Disclaimer
+              </Link>
+              <Link to="/refund-and-cancellation-policy" className="hover:text-white transition-colors py-1 sm:py-0">
+                Refund &amp; Cancellation Policy
+              </Link>
+            </nav>
           </div>
         </div>
       </div>

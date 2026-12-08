@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { siteConfig } from '../../config/site';
 import { candidateServices, serviceCategories } from '../../data/services';
 import { trackConversionEvent } from '../../utils/analytics';
+import { Link } from '../common/Link';
+import { useRouter } from '../../context/RouterContext';
 import {
   AlertCircle,
   CheckCircle2,
@@ -27,6 +29,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
   heading = 'Statutory Consultation Dossier',
   subheading,
 }) => {
+  const { closeEnquiryModal } = useRouter();
   const [fullName, setFullName] = useState('');
   const [contactNumber, setContactNumber] = useState('');
   const [selectedService, setSelectedService] = useState(initialService || '');
@@ -455,6 +458,41 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
           </button>
           <p className="text-[11px] text-[#6C7A89] text-center mt-2 leading-relaxed">
             Opens in WhatsApp so you can review and approve your message before sending.
+          </p>
+          <p className="text-[10.5px] text-[#6C7A89] text-center mt-2 pt-2 border-t border-slate-100 leading-relaxed">
+            By proceeding, you acknowledge our{' '}
+            <Link
+              to="/terms-and-conditions"
+              onClick={() => { if (isModal) closeEnquiryModal(); }}
+              className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2 font-medium"
+            >
+              Terms &amp; Conditions
+            </Link>
+            ,{' '}
+            <Link
+              to="/privacy-policy"
+              onClick={() => { if (isModal) closeEnquiryModal(); }}
+              className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2 font-medium"
+            >
+              Privacy Policy
+            </Link>
+            ,{' '}
+            <Link
+              to="/disclaimer"
+              onClick={() => { if (isModal) closeEnquiryModal(); }}
+              className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2 font-medium"
+            >
+              Disclaimer
+            </Link>
+            , and{' '}
+            <Link
+              to="/refund-and-cancellation-policy"
+              onClick={() => { if (isModal) closeEnquiryModal(); }}
+              className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2 font-medium"
+            >
+              Refund &amp; Cancellation Policy
+            </Link>
+            .
           </p>
         </div>
       </form>

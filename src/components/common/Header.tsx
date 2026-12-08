@@ -120,20 +120,30 @@ export const Header: React.FC = () => {
                     onClick={() => setActiveDropdown(isOpen ? null : item.title)}
                     aria-expanded={isOpen}
                     className={`inline-flex items-center gap-1 py-2 px-2.5 rounded-lg text-[13px] font-semibold whitespace-nowrap transition-colors cursor-pointer ${
-                      isOpen || isActiveRoute
-                        ? 'text-[#152E4D] bg-slate-100/80'
-                        : 'text-slate-700 hover:text-[#152E4D] hover:bg-slate-50'
+                      item.featured
+                        ? isOpen || isActiveRoute
+                          ? 'text-[#D99A32] bg-[#D99A32]/10'
+                          : 'text-[#D99A32] hover:text-[#B87E22] hover:bg-[#D99A32]/10'
+                        : isOpen || isActiveRoute
+                          ? 'text-[#152E4D] bg-slate-100/80'
+                          : 'text-slate-700 hover:text-[#152E4D] hover:bg-slate-50'
                     }`}
                   >
-                    <span className={idx === 0 ? 'font-bold' : undefined}>{item.title}</span>
+                    <span className={idx === 0 ? 'font-bold text-[#D99A32]' : undefined}>{item.title}</span>
                     {item.featured && (
                       <span className="text-[10px] font-mono uppercase tracking-wider text-[#D99A32] bg-[#D99A32]/10 border border-[#D99A32]/30 px-1.5 py-0.5 rounded font-bold ml-1">
                         MEA
                       </span>
                     )}
                     <ChevronDown
-                      className={`w-3.5 h-3.5 text-slate-400 transition-transform duration-150 ${
-                        isOpen ? 'rotate-180 text-[#152E4D]' : ''
+                      className={`w-3.5 h-3.5 transition-transform duration-150 ${
+                        item.featured
+                          ? isOpen
+                            ? 'rotate-180 text-[#D99A32]'
+                            : 'text-[#D99A32]'
+                          : isOpen
+                            ? 'rotate-180 text-[#152E4D]'
+                            : 'text-slate-400'
                       }`}
                     />
                   </button>
@@ -336,7 +346,7 @@ export const Header: React.FC = () => {
                         >
                           <div className="min-w-0 pr-3">
                             <div className="flex items-center gap-2">
-                              <span className={`text-sm font-bold ${isRa ? 'text-[#121B24]' : 'text-[#121B24]'}`}>
+                              <span className={`text-sm font-bold ${isRa ? 'text-[#D99A32]' : 'text-[#121B24]'}`}>
                                 {menu.title}
                               </span>
                               {menu.featured && (
@@ -409,11 +419,11 @@ export const Header: React.FC = () => {
               <div className="flex items-center justify-between text-xs text-slate-500 px-1">
                 <span>Chennai Advisory Desk</span>
                 <a
-                  href="tel:+918691001900"
+                  href="tel:+917812877363"
                   className="inline-flex items-center gap-1.5 font-bold text-[#152E4D] py-1 min-h-[36px]"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#D99A32]" />
-                  <span>+91 86910 01900</span>
+                  <span>+91 78128 77363</span>
                 </a>
               </div>
             </div>

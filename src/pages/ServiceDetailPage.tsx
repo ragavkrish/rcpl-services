@@ -227,7 +227,15 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             <div className="mt-4 sm:mt-6 p-3.5 sm:p-4 bg-slate-50 border-l-2 sm:border border-[#1D4ED8] sm:border-slate-200 rounded-none sm:rounded-xl flex items-start gap-3">
               <Info className="w-4 h-4 text-[#1D4ED8] shrink-0 mt-0.5" />
               <p className="text-xs text-slate-500 leading-relaxed">
-                <strong className="text-[#121B24]">Procedural Notice:</strong> Registration criteria and timelines vary by jurisdiction and workload at respective Registrar of Companies (ROC) or Trademark Registry offices.
+                <strong className="text-[#121B24]">Procedural Notice:</strong> Registration criteria and timelines vary by jurisdiction and workload at respective government authorities. Review our{' '}
+                <Link to="/disclaimer" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2 font-medium">
+                  Disclaimer
+                </Link>{' '}
+                and{' '}
+                <Link to="/refund-and-cancellation-policy" className="text-[#152E4D] hover:text-[#1D4ED8] underline underline-offset-2 font-medium">
+                  Refund &amp; Cancellation Policy
+                </Link>{' '}
+                for statutory fee segregation and engagement terms.
               </p>
             </div>
           </div>

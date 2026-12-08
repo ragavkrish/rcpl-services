@@ -17,6 +17,9 @@ import { ContactPage } from './pages/ContactPage';
 import { FAQPage } from './pages/FAQPage';
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { TermsOfServicePage } from './pages/TermsOfServicePage';
+import { CookiePolicyPage } from './pages/CookiePolicyPage';
+import { DisclaimerPage } from './pages/DisclaimerPage';
+import { RefundPolicyPage } from './pages/RefundPolicyPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { getServiceBySlug, getCategoryBySlug } from './data/services';
 
@@ -35,7 +38,13 @@ const AppContent: React.FC = () => {
     } else if (route.name === 'privacy') {
       title = 'Privacy Policy — RCPL Services';
     } else if (route.name === 'terms') {
-      title = 'Terms of Service — RCPL Services';
+      title = 'Terms & Conditions — RCPL Services';
+    } else if (route.name === 'cookie') {
+      title = 'Cookie Policy — RCPL Services';
+    } else if (route.name === 'disclaimer') {
+      title = 'Disclaimer — RCPL Services';
+    } else if (route.name === 'refund') {
+      title = 'Refund & Cancellation Policy — RCPL Services';
     } else if (route.name === 'category' && route.params.categorySlug) {
       const cat = getCategoryBySlug(route.params.categorySlug);
       if (cat) {
@@ -70,6 +79,12 @@ const AppContent: React.FC = () => {
         return <PrivacyPolicyPage />;
       case 'terms':
         return <TermsOfServicePage />;
+      case 'cookie':
+        return <CookiePolicyPage />;
+      case 'disclaimer':
+        return <DisclaimerPage />;
+      case 'refund':
+        return <RefundPolicyPage />;
       case 'category':
         return <CategoryPage categorySlug={route.params.categorySlug || ''} />;
       case 'service-detail':

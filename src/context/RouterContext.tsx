@@ -14,6 +14,9 @@ export interface ParsedRoute {
     | 'faq'
     | 'privacy'
     | 'terms'
+    | 'cookie'
+    | 'disclaimer'
+    | 'refund'
     | 'category'
     | 'service-detail'
     | 'not-found';
@@ -50,8 +53,25 @@ export function parsePath(path: string): ParsedRoute {
   if (cleanPath === '/privacy-policy' || cleanPath === '/privacy') {
     return { name: 'privacy', params: {} };
   }
-  if (cleanPath === '/terms-of-service' || cleanPath === '/terms') {
+  if (
+    cleanPath === '/terms-and-conditions' ||
+    cleanPath === '/terms-of-service' ||
+    cleanPath === '/terms'
+  ) {
     return { name: 'terms', params: {} };
+  }
+  if (cleanPath === '/cookie-policy' || cleanPath === '/cookies') {
+    return { name: 'cookie', params: {} };
+  }
+  if (cleanPath === '/disclaimer') {
+    return { name: 'disclaimer', params: {} };
+  }
+  if (
+    cleanPath === '/refund-and-cancellation-policy' ||
+    cleanPath === '/refund-policy' ||
+    cleanPath === '/cancellation-policy'
+  ) {
+    return { name: 'refund', params: {} };
   }
   if (cleanPath === '/services') {
     // Redirect to default category view
